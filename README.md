@@ -107,4 +107,4 @@ Optional LiveKit credentials are preserved for future LiveKit integration but ar
 
 ## Notes
 
-The original folders remain reference-only and are not imported or modified. The LiveKit and Jarvis memories/tooling concepts were adapted into a smaller environment-based local pipeline so the implementation has one clear entry point and no dependency on a browser setup flow.
+Parallax runs from a single entry point (`main.py`) with a lightweight, environment-based local pipeline rather than a browser setup flow, keeping real-time vision, voice/LLM tooling, and desktop actions cleanly decoupled. Optional LiveKit variables remain available for future integration without affecting local voice or console execution.
