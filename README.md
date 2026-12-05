@@ -1,6 +1,6 @@
 # Parallax
 
-Parallax is a unified desktop assistant that combines MediaPipe/OpenCV hand control with a voice and LLM interface. It ports the useful behaviors from `Hand-Gesture-PC-Control` and `Jarvis-Part-13` without modifying either reference repository.
+Parallax is a unified multimodal desktop assistant that pairs real-time computer vision tracking with a voice and LLM interface over a shared OS control layer. Built as a standalone, environment-driven application with a single entry point, it routes vision gestures and spoken or text commands through coordinated runtime state.
 
 ## Requirements
 
