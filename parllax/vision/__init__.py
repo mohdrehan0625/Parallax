@@ -1,1 +1,0 @@
-"""MediaPipe/OpenCV vision subsystem."""
