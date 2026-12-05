@@ -1,0 +1,24 @@
+# Python 3.11/3.12 recommended
+opencv-python>=4.10,<5
+mediapipe>=0.10.20,<0.11
+numpy>=1.26,<2
+pyautogui>=0.9.54,<1
+python-dotenv>=1.0,<2
+requests>=2.32,<3
+
+# Voice input/output
+SpeechRecognition>=3.10,<4
+pyttsx3>=2.90,<3
+PyAudio>=0.2.14,<0.3
+
+# LLM providers
+openai>=1.50,<3
+google-generativeai>=0.8,<1
+
+# Optional LiveKit integration helpers
+livekit>=0.18,<1
+livekit-agents>=0.12,<2
+livekit-plugins-google>=0.12,<1
+livekit-plugins-openai>=0.12,<1
+livekit-plugins-silero>=0.7,<1
+livekit-plugins-noise-cancellation>=0.2,<1
